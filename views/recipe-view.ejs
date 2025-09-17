@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%- recipe.name %></title>
+    <%- include('partials/header.ejs') %>
+    <link rel="stylesheet" href="/styles/recipe-viewer.css">
+</head>
+<body>
+    <%- include('partials/navbar.ejs') %>
+    <div id="main-recipe-display">
+        <img src="/images/<%- type %> images/<%- recipe.image %>" alt="<%- recipe.name %>">
+        <h1 class="righteous-regular"><%- recipe.name %></h1>
+        <div id="time-div">
+            <h3 class="righteous-regular">Prep Time: <%- recipe.prepTime %> Mins</h3>
+            <h3 class="righteous-regular">Cook Time: <%- recipe.cookTime %> Mins</h3>
+            <h3 class="righteous-regular">Total Time: <%- recipe.totalTime %> Mins</h3>
+        </div>
+        <div id="ingredients-div">
+            <h3 class="righteous-regular">Ingredients:</h3>
+            <ul>
+                <% recipe.ingredients.forEach(ingredient => { %>
+                    <li><strong><%- ingredient.item %> <%- ingredient.quantity %></strong></li>
+                <% }) %>
+            </ul>
+        </div>
+        <div id="instructions-div">
+            <h3 class="righteous-regular">Instructions:</h3>
+            <ol>
+                <% recipe.instructions.forEach(instruction => { %>
+                    <li class="instruction-li"><strong><%- instruction %></strong></li>
+                <% }) %>
+            </ol>
+        </div>
+    </div>
+    <%- include('partials/footer.ejs') %>
+</body>
+</html>

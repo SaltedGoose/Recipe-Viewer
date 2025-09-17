@@ -1,0 +1,43 @@
+{
+    "recipes":[
+        {
+            "id" : 1,
+            "name" : "Mozzarella Triangles",
+            "description" : "Mozzarella Triangles in a rich Tomato Sauce",
+            "image" : "Mozzarella Triangles.jpg",
+            "prepTime" : 40,
+            "cookTime" : 20,
+            "totalTime" : 60,
+            "ingredients" : [
+                {"quantity" : "250g", "item" : "Mozzarella Cheese"},
+                {"quantity" : "1 Cup", "item" : "Plain Flour"},
+                {"quantity" : "2", "item" : "Eggs"},
+                {"quantity" : "1 & 1/2 Cups", "item" : "Bread Crumbs (Italian Seasoned)"},
+                {"quantity" : "1 tsp", "item" : "Oregano"},
+                {"quantity" : "2 Cloves Crushed", "item" : "Garlic"},
+                {"quantity" : "400g", "item" : "Chopped Tomatoes"},
+                {"quantity" : "1 tbsp", "item" : "Tomato Puree"},
+                {"quantity" : "1 tsp", "item" : "Sugar"},
+                {"quantity" : "?", "item" : "Salt"},
+                {"quantity" : "?", "item" : "Pepper"}
+            ],
+            "instructions" : [
+                "Slice the Mozzarella into 1cm thick slices",
+                "Cut each slice diagonally in half to make Triangles",
+                "Dry the Slices in Kitchen Roll for 10 mins",
+                "Set up three bowls flour (Salt/Pepper), Eggs (Beaten), Breadcrumbs (Seasoned)",
+                "Dip each Triangle in this order: Flour, Egg, Breadcrumbs, Egg and then Breadcrumbs",
+                "Put Triangles on a Plate and freeze for 15-20 mins",
+                "Heat Olive Oil in a Sauce Pan",
+                "Cook Garlic in Oil for 1-2 mins",
+                "Add Chopped Tomatoes, Tomato Puree, Sugar, Salt and Pepper",
+                "Simmer for 15-20 mins",
+                "Heat 2-3cm of oil in a pan until a wooden spoon dipped in starts to bubble",
+                "Fry Triangles for 1-2 mins a side",
+                "Drain excess oil off Triangles on some Kitchen Roll",
+                "Serve Triangles and Sauce Together"
+            ],
+            "tags" : ["Italian", "Cheese", "Starter"]
+        }   
+    ]
+}

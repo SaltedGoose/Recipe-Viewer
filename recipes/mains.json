@@ -1,0 +1,195 @@
+{
+    "recipes":[
+        {
+            "id" : 1,
+            "name" : "Garlic Butter Chicken Pasta",
+            "description" : "Garlic Butter Chicken in a Cream Cheese and Herb Sauce",
+            "image" : "Garlic Butter Chicken Pasta.jpg",
+            "prepTime" : 10,
+            "cookTime" : 25,
+            "totalTime" : 35,
+            "ingredients" : [
+                {"quantity" : "2", "item" : "Chicken Breasts"},
+                {"quantity" : "4 tbps", "item" : "Butter"},
+                {"quantity" : "4 Cloves", "item" : "Garlic"},
+                {"quantity" : "1 tsp", "item" : "Paprika"},
+                {"quantity" : "1 & 1/2 tsp", "item" : "Salt"},
+                {"quantity" : "1 tsp", "item" : "Pepper"},
+                {"quantity" : "1/2 tsp", "item" : "Thyme"},
+                {"quantity" : "1/2 tsp", "item" : "Oregano"},
+                {"quantity" : "?", "item" : "Pasta"},
+                {"quantity" : "1/2 Cup", "item" : "Cream"},
+                {"quantity" : "1/2 Cup", "item" : "Parmesan Cheese"}
+            ],
+            "instructions" : [
+                "Cook Pasta",
+                "Melt 2 tbsp of Butter and fry Chicken in 1 tsp Paprika, 1/2 tsp Salt, Pepper, Thyme and Oregano",
+                "Add 2 Cloves of Garlic (Minced) and fry for two more mins",
+                "Clean out pan",
+                "Melt 2 tbps Butter in Pan and fry 2 Cloves of Garlic for two mins",
+                "Pour in Cream and bring to a gentle simmer",
+                "Stir in Parmesan Cheese, 1 tsp Salt and 1/2 tsp Pepper",
+                "Simmer for 3 - 5 mins or until sauce has thickend",
+                "Add Pasta and Chicken to Pan and stir until everything is coated evenly",
+                "Then serve while hot"
+            ],
+            "tags" : ["Pasta", "Italian", "Main"]
+        },
+        {
+            "id" : 2,
+            "name" : "Cheesy Chicken Wraps",
+            "description" : "Seasoned Chicken in a Cheesy Garlic Sauce. Wrapped.",
+            "image" : "Cheesy Chicken Wraps.JPG",
+            "prepTime" : 10,
+            "cookTime" : 30,
+            "totalTime" : 40,
+            "ingredients" : [
+                {"quantity" : "2", "item" : "Chicken Breasts"},
+                {"quantity" : "1 tsp", "item" : "Garlic Powder"},
+                {"quantity" : "1 tsp", "item" : "Paprika"},
+                {"quantity" : "1/2 tsp", "item" : "Onion Powder"},
+                {"quantity" : "?", "item" : "Salt"},
+                {"quantity" : "?", "item" : "Pepper"},
+                {"quantity" : "1 & 1/2 tbps", "item" : "Butter"},
+                {"quantity" : "1/2 Cup", "item" : "Cream"},
+                {"quantity" : "1/4 Cup", "item" : "Parmesan Cheese"},
+                {"quantity" : "4", "item" : "Large Wraps"},
+                {"quantity" : "1 Cup", "item" : "Cheddar Cheese"},
+                {"quantity" : "1/4 Cup", "item" : "Mozzarella Cheese"}
+            ],
+            "instructions" : [
+                "Cook Chicken in 1 tsp Paprika and Garlic Powder, 1/2 tsp Onion Powder, Salt and Pepper",
+                "Clean out pan",
+                "Melt 1 & 1/2 tbsp Butter in Pan and try Garlic for 2 mins",
+                "Pour in Cream and bring to a gentle simmer",
+                "Stir in Parmesan Cheese, Salt and Pepper and simmer for 2 - 3 mins until sauce thickens slightly",
+                "Warm Wraps in Microwave for 10 Secs",
+                "Assemble Wraps with Chicken, Sauce, Cheddar Cheese and Mozzerella Cheese",
+                "Fold the Wraps tucking in the sides as you roll them up",
+                "Toast the Wraps in a Toastie Maker until crispy and Cheese has begun to melt",
+                "Slice Wraps in hald and serve while hot"
+            ],
+            "tags" : ["Cheese", "Chicken", "Main"]
+        },
+        {
+            "id" : 3,
+            "name" : "Chicken Parmesan Calzone",
+            "description" : "Seasoned Chicken in a Marinara Sauce and Cheese wrapped in a Pizza Dough",
+            "image" : "Chicken Parmesan Calzone.jpg",
+            "prepTime" : 25,
+            "cookTime" : 20,
+            "totalTime" : 45,
+            "ingredients" : [
+                {"quantity" : "2", "item" : "Chicken Breasts"},
+                {"quantity" : "1 tsp", "item" : "Garlic Powder"},
+                {"quantity" : "1 tsp", "item" : "Garlic Italian Seasoning"},
+                {"quantity" : "1 Cup", "item" : "Marinara Sauce"},
+                {"quantity" : "1 Cup", "item" : "Mozzarella Cheese"},
+                {"quantity" : "1/2 Cup", "item" : "Parmesan Cheese"},
+                {"quantity" : "?", "item" : "Salt"},
+                {"quantity" : "?", "item" : "Pepper"},
+                {"quantity" : "2 Packs", "item" : "Pizza Dough"},
+                {"quantity" : "1", "item" : "Egg (Beaten)"}
+            ],
+            "instructions" : [
+                "In a Pan fry Chicken in 1 tsp Garlic Powder and Garlic Italian Seasoning, Salt and Pepper",
+                "Roll out Pizza Dough into a large circle on a lightly floured surface. 1/4 inch Thick",
+                "On one half of the Dough Spread a layer of Marinara Sauce leaving the edges dry",
+                "Add the Cooked Chicken on top of the Sauce followed by Mozzarella and Parmesan Cheese",
+                "Fold the other half of the Dough over the filling pressing the edges together to seal.",
+                "Use a fork to crimp the edges to ensure its sealed",
+                "Brush the beaten egg on the top of the Calzone and make slits in the top using a Knife so Steam can escape",
+                "Cook in the Oven at 220C for 10 mins turn it around and then cook for 10 more mins",
+                "Remove from Oven, cut into serving and serve while hot"
+            ],
+            "tags" : ["Chicken", "Italian", "Cheese", "Pizza", "Main"]
+        },
+        {
+            "id" : 4,
+            "name" : "Gammon Stew",
+            "description" : "Gammon Stew with Potatoes, Carrots and Dumplings",
+            "image" : "",
+            "prepTime" : 20,
+            "cookTime" : 400,
+            "totalTime" : 420,
+            "ingredients" : [
+                {"quantity" : "1", "item" : "Gammon"},
+                {"quantity" : "1 & 1/2 Bags", "item" : "Potatoes"},
+                {"quantity" : "1/2 Bag", "item" : "Carrots"},
+                {"quantity" : "2 Bags", "item" : "Dumplings Mix"},
+                {"quantity" : "4 Cubes", "item" : "Oxo"},
+                {"quantity" : "1/5 Tub", "item" : "Gravy Granules"}
+            ],
+            "instructions" : [
+                "Boil Gammon in mixture of oxo, gravy garnules and hot water for 6hrs",
+                "Peel Potatoes and Carrots and chop into small pieces",
+                "Remove Gammon from Pan. Remove Fat, Shred and set aside",
+                "Remove any fat from mixture in Pan",
+                "Add Chopped Potatoes and Carrots into Pan Mixture and Boil for 20 mins",
+                "Prepare Dumplings",
+                "Add Dumplings to Mixture followed by Shredded Gammon and Boil for a further 20 mins",
+                "Then serve while hot"
+            ],
+            "tags" : ["Stew", "Gammon", "Vegtables", "Main"]
+        },
+        {
+            "id" : 5,
+            "name" : "Chicken and Broccoli Pasta Bake",
+            "description" : "Chicken and Broccoli Pasta Bake covered in Cheese and baked in Oven",
+            "image" : "Chicken Broccoli Pasta Bake.JPG",
+            "prepTime" : 10,
+            "cookTime" : 50,
+            "totalTime" : 60,
+            "ingredients" : [
+                {"quantity" : "2", "item" : "Chicken Breasts"},
+                {"quantity" : "1", "item" : "Broccoli"},
+                {"quantity" : "1/2 Dish", "item" : "Pasta"},
+                {"quantity" : "1 Jar", "item" : "Creamy Tomato Sauce"},
+                {"quantity" : "?", "item" : "Shredded Mozzarella Cheese"},
+                {"quantity" : "?", "item" : "Sliced Mozzarella Cheese"},
+                {"quantity" : "1 tsp", "item" : "Paprika"},
+                {"quantity" : "1 tsp", "item" : "Garlic Powder"},
+                {"quantity" : "1/2 tsp", "item" : "Onion Powder"},
+                {"quantity" : "1 & 1/2 tbsp", "item" : "Butter"}
+
+            ],
+            "instructions" : [
+                "Cook Pasta",
+                "Once Pasta nearly cooked add Broccoli and boil till both cooked",
+                "Melt 1 & 1/2 Butter in a Pan and then Fry Chicken in 1tsp Paprika and Garlic Powder and 1/2 tsp Onion Powder",
+                "Mix Pasta, Sauce and Chicken in a Pan until everthing is coated",
+                "Add Pasta to Dish and add Shredded Mozzarella occasionally",
+                "Once Dish is full top with Sliced Mozzarella",
+                "Heat Oven to 180C and cook Pasta Bake for 40 mins",
+                "Then serve while hot"
+            ],
+            "tags" : ["Pasta", "Chicken", "Cheese", "Main"]
+        },
+        {
+            "id" : 6,
+            "name" : "Spaghetti Carbonara",
+            "description" : "Spaghetti, Chicken and Bacon Lardons in a Cream Cheese Sauce.",
+            "image" : "Shepards Pie.jpg",
+            "prepTime" : 10,
+            "cookTime" : 30,
+            "totalTime" : 40,
+            "ingredients" : [
+                {"quantity" : "500g", "item" : "Spaghetti"},
+                {"quantity" : "270ml", "item" : "Cream"},
+                {"quantity" : "50g", "item" : "Parmesan Cheese"},
+                {"quantity" : "100g", "item" : "Bacon Lardons"}
+            ],
+            "instructions" : [
+                "Chop Chicken into small pieces",
+                "Cook Pasta",
+                "Fry Chicken in pan",
+                "When Chicken is nearly done throw in Bacon Lardons to cook until Chicken is cooked",
+                "Pour Cream and add Cheese to Spaghetti and stir until mixed",
+                "Add Chicken and Bacon Lardons and stir until Chicken is coated in Sauce",
+                "Finally put pan back on heat and keep stiring until food is hot.",
+                "Then serve while hot"
+            ],
+            "tags" : ["Italian", "Pasta", "Main"]
+        }
+    ]
+}

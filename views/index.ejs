@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home</title>
+        <%- include('partials/header.ejs') %>
+        <link rel="stylesheet" href="/styles/index.css">
+    </head>
+    <body>
+        <%- include('partials/navbar.ejs') %>
+        <div id="main">
+            <table id="home-display">
+                <tr>
+                    <td><img src="images/main display images/Cheesy Chicken Wraps.JPG" alt="Cheesy Chicken Wraps"></td>
+                    <td><img src="images/main display images/Chicken Broccoli Pasta Bake.JPG" alt="Chicken Broccoli Pasta Bake"></td>
+                    <td><img src="images/main display images/Chicken Parmesan Calzone.jpg" alt="Chicken Parmesan Calzone"></td>
+                </tr>
+                <tr>
+                    <td><img src="images/main display images/Garlic Butter Chicken Pasta.jpg" alt="Garlic Butter Chicken Pasta"></td>
+                    <td><h1 class="righteous-regular">Recipe Viewer</h1></td>
+                    <td><img src="images/main display images/Mozzarella Triangles.jpg" alt="Mozzerella Triangles"></td>
+                </tr>
+                <tr>
+                    <td><img src="images/main display images/Scooby Snacks.jpg" alt="Scooby Snacks"></td>
+                    <td><img src="images/main display images/Shepards Pie.jpg" alt="Shepards Pie"></td>
+                    <td><img src="images/main display images/Smartie Brownie Cookies.JPG" alt="Smartie Brownie Cookies"></td>
+                </tr>
+            </table>
+            <h2 class="righteous-regular section-header">Starters</h2>
+            <hr>
+            <div id="starters">
+                <button class="btn btn-primary previous" data-type="starters">←</button>
+                <div class="card custom-card" id="starters-card" style="width: 18rem;">
+                    <img src="" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title"></h5>
+                        <p class="card-text"></p>
+                        <a href="#" class="btn btn-primary">Go to Recipe</a>
+                    </div>
+                </div>
+                <button class="btn btn-primary forward" data-type="starters">→</button>
+            </div>
+            <h2 class="righteous-regular section-header">Mains</h2>
+            <hr>
+            <div id="mains">
+                <button class="btn btn-primary previous" data-type="mains">←</button>
+                <div class="card custom-card" id="mains-card" style="width: 18rem;">
+                    <img src="" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title"></h5>
+                        <p class="card-text"></p>
+                        <a href="#" class="btn btn-primary">Go to Recipe</a>
+                    </div>
+                </div>
+                <button class="btn btn-primary forward" data-type="mains">→</button>
+            </div>
+            <hr>
+            <h2 class="righteous-regular section-header">Desserts</h2>
+            <div id="desserts">
+                <button class="btn btn-primary previous" data-type="desserts">←</button>
+                <div class="card custom-card" id="desserts-card" style="width: 18rem;">
+                    <img src="" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title"></h5>
+                        <p class="card-text"></p>
+                        <a href="#" class="btn btn-primary">Go to Recipe</a>
+                    </div>
+                </div>
+                <button class="btn btn-primary forward" data-type="desserts">→</button>
+            </div>
+        </div>
+        <%- include('partials/footer.ejs') %>
+        <script id="server-data" type="application/json">
+            <%- JSON.stringify(recipes) %>
+        </script>
+        <script src="/index.js"></script>
+    </body>
+</html>
