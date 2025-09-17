@@ -51,6 +51,7 @@
                 {"quantity" : "?", "item" : "Salt"},
                 {"quantity" : "?", "item" : "Pepper"},
                 {"quantity" : "1 & 1/2 tbps", "item" : "Butter"},
+                {"quantity" : "2 Cloves", "item" : "Garlic"},
                 {"quantity" : "1/2 Cup", "item" : "Cream"},
                 {"quantity" : "1/4 Cup", "item" : "Parmesan Cheese"},
                 {"quantity" : "4", "item" : "Large Wraps"},
@@ -60,7 +61,7 @@
             "instructions" : [
                 "Cook Chicken in 1 tsp Paprika and Garlic Powder, 1/2 tsp Onion Powder, Salt and Pepper",
                 "Clean out pan",
-                "Melt 1 & 1/2 tbsp Butter in Pan and try Garlic for 2 mins",
+                "Melt 1 & 1/2 tbsp Butter in Pan and fry Garlic for 2 mins",
                 "Pour in Cream and bring to a gentle simmer",
                 "Stir in Parmesan Cheese, Salt and Pepper and simmer for 2 - 3 mins until sauce thickens slightly",
                 "Warm Wraps in Microwave for 10 Secs",
