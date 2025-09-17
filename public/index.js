@@ -13,8 +13,6 @@ $(document).ready(function() {
     };
 
     function renderCard (card, recipe, type){
-        console.log(recipe);
-        console.log(type);
         const cardImg = $(`#${card} img`);
         const cardTitle = $(`#${card} .card-title`);
         const cardDescription = $(`#${card} .card-text`);

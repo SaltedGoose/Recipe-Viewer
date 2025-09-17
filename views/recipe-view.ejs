@@ -21,7 +21,7 @@
             <h3 class="righteous-regular">Ingredients:</h3>
             <ul>
                 <% recipe.ingredients.forEach(ingredient => { %>
-                    <li><strong><%- ingredient.item %> <%- ingredient.quantity %></strong></li>
+                    <li><strong><%- ingredient.quantity %> - <%- ingredient.item %></strong></li>
                 <% }) %>
             </ul>
         </div>
